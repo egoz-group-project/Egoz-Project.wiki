@@ -66,4 +66,10 @@ alternate 2:
 7) fill in user information
 8) click add to save the user to the database
 
+exception flow:
+	1)if the user already exists when trying to add a user alert the admin that the user is already in use
+	2)if the user does not exist when deleting a user alert the admin that the user does not exist
+
+
+post-conditions: changed a users status
 
