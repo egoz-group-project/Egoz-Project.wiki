@@ -43,29 +43,23 @@ players: admin, database
 preconditions: logged in as admin. 
 
 Basic flow:
-	1) click on menu
-	2) menu pops up
-	3) click on manage users
-	4) manage users setting show up
-	5) search for a user
-	6) click the user
-	7) user information shows up
-	8) change the information
-	9) save the changes into the database
+1) click on the menu
+2) menu pops up
+3) click on manage users
+4) manage users' setting show up
+5) search for a user
+6) click the user
+7) user information shows up
+8) change the information
+9) save the changes into the database
 
 alternate flow:
-	alternate 1)
-		8) delete / block a user
-		9) update database
-	alternate 2)
-		5) click on add a user
-		6) user information shows up 
-		7) fill in user information
-		8) click add to save the user to the database
+alternate 1)
+8) delete / block a user
+9) update the database
+alternate 2)
+5) click on add a user
+6) user information shows up 
+7) fill in user information
+8) click add to save the user to the database
 
-exception flow:
-	1)if the user already exists when trying to add a user alert the admin that the user is already in use
-	2)if the user does not exist when deleting a user alert the admin that the user does not exist
-
-
-post-conditions: changed a users status
