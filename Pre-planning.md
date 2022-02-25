@@ -2,6 +2,7 @@
 ![](UML.png)
 
 
+
 # Use Case Templates
 ## Name: Make a payment for membership or donation
 
@@ -78,7 +79,7 @@ post-conditions: changed a users status
 
 ## Name: Open forum
 
-Brief description: Each user will be able to open a forum for a specific purpose of his choice, whether it is a forum for talking about politics, the unit, jobs and so on...
+Brief description: Each user will be able to open a forum for a specific purpose of his choice, whether it is a forum for talking about politics, the unit, jobs, and so on...
 
 players: user, admin, DB
 
