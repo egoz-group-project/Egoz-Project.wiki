@@ -1,3 +1,5 @@
+
+***
 # Use Case Templates
 ## Name: Make a payment for membership or donation
 
@@ -63,4 +65,5 @@ alternate 2:
 6) user information shows up 
 7) fill in user information
 8) click add to save the user to the database
+
 
