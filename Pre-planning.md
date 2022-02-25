@@ -1,7 +1,5 @@
 # Use Case UML
 
-![UML.jpeg](D:\אריה\Documents\לימודים\תואר הנדסת תוכנה\שנה ג\סמסטר ב\פרויקט סיירת צפונית)
-
 
 # Use Case Templates
 ## Name: Make a payment for membership or donation
