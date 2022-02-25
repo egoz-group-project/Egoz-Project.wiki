@@ -1,4 +1,4 @@
-# Use case Templates
+# Use Case Templates
 ## Name: Make a payment for membership or donation
 
 Brief Description: The user will have the possibility to make a payment that is linked to the organization. This payment will be registered as a donation or as a membership payment. 
