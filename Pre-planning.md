@@ -1,10 +1,10 @@
 # Use Case UML
-![](D:\אריה\Documents\לימודים\תואר הנדסת תוכנה\שנה ג\סמסטר ב\פרויקט סיירת צפונית)
+
 
 
 
 # Use Case Templates
-## Name: Make a payment for membership or donation
+## Name: Make a payment for membership or donation![](D:\אריה\Documents\לימודים\תואר הנדסת תוכנה\שנה ג\סמסטר ב\פרויקט סיירת צפונית\UML.jpg)
 
 Brief Description: The user will have the possibility to make a payment that is linked to the organization. This payment will be registered as a donation or as a membership payment. 
 
