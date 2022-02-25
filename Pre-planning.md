@@ -54,10 +54,11 @@ Basic flow:
 9) save the changes into the database
 
 alternate flow:
-  alternate 1)
-          8) delete / block a user
-          9) update the database
-alternate 2)
+alternate 1:
+8) delete / block a user
+9) update the database
+
+alternate 2:
 5) click on add a user
 6) user information shows up 
 7) fill in user information
