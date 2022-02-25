@@ -1,6 +1,5 @@
 # Use Case UML
-![](D:\אריה\Documents\לימודים\תואר הנדסת תוכנה\שנה ג\סמסטר ב\פרויקט סיירת צפונית\UML.jpg)
-![](UML.jpg)
+
 
 
 # Use Case Templates
