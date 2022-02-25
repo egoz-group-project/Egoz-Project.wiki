@@ -117,11 +117,9 @@ Basic flow:
   5) select type of job
   5) upload job
   
-alternate flow:
-  -
+alternate flow: ----
   
-exception flow:
-  -
+exception flow: ----
 
 post-conditions:
 The job appears on the jobs page
