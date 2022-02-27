@@ -1,1 +1,5 @@
-Welcome to the EgozProject wiki!
+## Organization Description:
+
+
+
+## The Project's Target:
