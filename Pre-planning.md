@@ -2,7 +2,7 @@
 ![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/UML1.jpg)
 
 # Use Case Templates
-### Name: Upload Job
+### Upload Job
 
 description:
   The user will be able to upload a job page.
@@ -31,7 +31,10 @@ exception flow: ----
 post-conditions:
 The job appears on the jobs page
 
-### Name: Open forum
+
+
+
+### Open forum
 
 Brief description: Each user will be able to open a forum for a specific purpose of his choice, whether it is a forum for talking about politics, the unit, jobs, and so on...
 
@@ -55,7 +58,8 @@ post-conditions: The forum is given a name and description
 
 
 
-### Name: Membership or donation payment
+
+### Membership or donation payment
 
 Brief Description: The user will have the possibility to make a payment that is linked to the organization. This payment will be registered as a donation or as a membership payment. 
 
@@ -88,7 +92,10 @@ exception flow:
 
 post-conditions: user has paid or donated the organization
 
-### Name: Manage Users
+
+
+
+### Manage Users
 
 description: the admin would be able to add a user, delete a user or change a user's information 
 
@@ -127,13 +134,6 @@ exception flow:
 
 
 post-conditions: changed a users status
-
-
-
-
-
-
-
 
 # Requirments:
 ### Non-Functional:
