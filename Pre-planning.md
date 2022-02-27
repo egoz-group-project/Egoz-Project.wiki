@@ -2,7 +2,7 @@
 ![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/UML.jpg)
 
 # Use Case Templates
-## Name: Make a payment for membership or donation
+### Name: Make a payment for membership or donation
 
 Brief Description: The user will have the possibility to make a payment that is linked to the organization. This payment will be registered as a donation or as a membership payment. 
 
@@ -37,7 +37,7 @@ exception flow:
 
 post-conditions:
 
-## Name: Manage Users
+### ## Name: Manage Users
 
 description: the admin would be able to add a user, delete a user or change a user's information 
 
@@ -75,7 +75,7 @@ exception flow:
 post-conditions: changed a users status
 
 
-## Name: Open forum
+### Name: Open forum
 
 Brief description: Each user will be able to open a forum for a specific purpose of his choice, whether it is a forum for talking about politics, the unit, jobs, and so on...
 
@@ -97,7 +97,7 @@ exception flow: If the forum is not given a name and description, the app will m
 post-conditions: The forum is given a name and description
 
 
-## Name: Upload Job
+### Name: Upload Job
 
 description:
   The user will be able to upload a job page.
