@@ -27,7 +27,7 @@ alternate flow:
 5) Inserting payment method
 6) receiving donation payment
 7) redirecting back to the app
-8) pop up a message the donation received
+8) pop up a message the Membership extended
 9) save changes into Database
 
        
