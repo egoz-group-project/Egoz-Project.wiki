@@ -22,7 +22,6 @@ Basic flow:
 9) save changes into Database
 
 alternate flow:
-
 3) press "renew membership"
 4) Redirecting to donation platform/website
 5) Inserting payment method
