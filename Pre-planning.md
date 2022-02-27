@@ -32,11 +32,9 @@ alternate flow:
 9) save changes into Database
 
        
-
 exception flow:
 
-
-post-conditions:
+post-conditions: user has paid or donated the organization
 
 ### Name: Manage Users
 
