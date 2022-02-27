@@ -116,12 +116,13 @@ preconditions:
  Log in successful
  
 Basic flow:
-	1) Select menu
-  2) The possible actions appear
-  3) Selecting the jobs page
-  4) Select "upload Job"
-  5) select type of job
-  5) upload job
+
+1) Select menu
+2) The possible actions appear
+3) Selecting the jobs page
+4) Select "upload Job"
+5) select type of job
+6) upload job
   
 alternate flow: ----
   
