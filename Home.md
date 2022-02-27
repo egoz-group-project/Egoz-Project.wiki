@@ -3,4 +3,4 @@
 
 
 ## The Project's Target:
-The aim of the project is to create a mobile application through which users will be able to follow and be updated about news, activities, and events of the organization. The app will allow users to open discussion forums and receive updates from admins or fellow users. In addition, it will create a management tool for the admins to ease the management of the members and group activities
+The aim of the project is to create a mobile application through which users will be able to follow and be updated about news, activities, and events of the organization. The app will allow users to open discussion forums and receive updates from admins or fellow users. In addition, it will create a management tool for the admins to ease running members and group activities
