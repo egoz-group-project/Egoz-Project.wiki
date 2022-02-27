@@ -88,10 +88,11 @@ players: user, admin, DB
 preconditions: Log in successful 
 
 Basic flow:
-	1)Click on menu
-	2)Click on forums
-	3)Click on open forum 
-	4)Write a title and description for the forum and click on Post
+
+1)Click on menu	
+2)Click on forums
+3)Click on open forum 
+4)Write a title and description for the forum and click on Post
 
 alternate flow:----
 
