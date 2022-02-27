@@ -1,4 +1,5 @@
 # Use Case UML
+![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/UML1.jpg)
 
 # Use Case Templates
 ### Name: Make a payment for membership or donation
