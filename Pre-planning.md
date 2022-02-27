@@ -2,7 +2,60 @@
 ![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/UML1.jpg)
 
 # Use Case Templates
-### Name: Make a payment for membership or donation
+### Name: Upload Job
+
+description:
+  The user will be able to upload a job page.
+  The user will be able to upload a file or write down details such as workplace and job scope.
+  Or conditions for a job candidate
+  
+players: 
+  app user
+  
+preconditions:
+ Log in successful
+ 
+Basic flow:
+
+1) Select menu
+2) The possible actions appear
+3) Selecting the jobs page
+4) Select "upload Job"
+5) select type of job
+6) upload job
+  
+alternate flow: ----
+  
+exception flow: ----
+
+post-conditions:
+The job appears on the jobs page
+
+### Name: Open forum
+
+Brief description: Each user will be able to open a forum for a specific purpose of his choice, whether it is a forum for talking about politics, the unit, jobs, and so on...
+
+players: user, admin, DB
+
+preconditions: Log in successful 
+
+Basic flow:
+
+1) Click on menu
+2) Click on forums
+3) Click on open forum 
+4) Write a title and description for the forum and click on Post
+
+alternate flow:----
+
+exception flow: If the forum is not given a name and description, the app will mark the missing information in red and require the user to complete it
+
+
+post-conditions: The forum is given a name and description
+
+
+
+### Name: Membership or donation payment
 
 Brief Description: The user will have the possibility to make a payment that is linked to the organization. This payment will be registered as a donation or as a membership payment. 
 
@@ -30,8 +83,7 @@ alternate flow:
 7) redirecting back to the app
 8) pop up a message the Membership extended
 9) save changes into Database
-
-       
+   
 exception flow:
 
 post-conditions: user has paid or donated the organization
@@ -77,57 +129,10 @@ exception flow:
 post-conditions: changed a users status
 
 
-### Name: Open forum
-
-Brief description: Each user will be able to open a forum for a specific purpose of his choice, whether it is a forum for talking about politics, the unit, jobs, and so on...
-
-players: user, admin, DB
-
-preconditions: Log in successful 
-
-Basic flow:
-
-1) Click on menu
-2) Click on forums
-3) Click on open forum 
-4) Write a title and description for the forum and click on Post
-
-alternate flow:----
-
-exception flow: If the forum is not given a name and description, the app will mark the missing information in red and require the user to complete it
 
 
-post-conditions: The forum is given a name and description
 
 
-### Name: Upload Job
-
-description:
-  The user will be able to upload a job page.
-  The user will be able to upload a file or write down details such as workplace and job scope.
-  Or conditions for a job candidate
-  
-players: 
-  app user
-  
-preconditions:
- Log in successful
- 
-Basic flow:
-
-1) Select menu
-2) The possible actions appear
-3) Selecting the jobs page
-4) Select "upload Job"
-5) select type of job
-6) upload job
-  
-alternate flow: ----
-  
-exception flow: ----
-
-post-conditions:
-The job appears on the jobs page
 
 
 # Requirments:
