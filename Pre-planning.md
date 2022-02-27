@@ -132,14 +132,16 @@ The job appears on the jobs page
 
 # Requirments:
 ### Non-Functional:
-Every action will be at most five clicks after successful login
-The application will save user information for re-entry purposes. 
-The system will have the official organization colors
+
+1. Every action will be at most five clicks after successful login
+2. The application will save user information for re-entry purposes. 
+3. The system will have the official organization colors
 
 ### Functional:
-The system will support 2 user types: Users and Admin
-The system will support both android and IOS systems
-The system requires an active internet connection
-The default language is Hebrew. 
-The system will support user identification via email and password.
+
+1. The system will support 2 user types: Users and Admin
+2. The system will support both android and IOS systems
+3. The system requires an active internet connection
+4. The default language is Hebrew. 
+5. The system will support user identification via email and password.
 
