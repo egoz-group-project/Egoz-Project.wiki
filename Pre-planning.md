@@ -37,7 +37,7 @@ exception flow:
 
 post-conditions:
 
-### ## Name: Manage Users
+### Name: Manage Users
 
 description: the admin would be able to add a user, delete a user or change a user's information 
 
