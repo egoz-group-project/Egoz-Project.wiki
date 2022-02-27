@@ -8,7 +8,7 @@ Brief Description: The user will have the possibility to make a payment that is 
 
 players: Admin, User, Database, Payment method
 
-preconditions: Log in successfully
+preconditions: Log in successful
 
 Basic flow:
 1) click on the Donation button on the home screen
@@ -43,7 +43,7 @@ description: the admin would be able to add a user, delete a user or change a us
 
 players: admin, database
 
-preconditions: logged in as admin. 
+preconditions: logged in successfully as an Admin. 
 
 Basic flow:
 1) click on the menu
@@ -81,7 +81,7 @@ Brief description: Each user will be able to open a forum for a specific purpose
 
 players: user, admin, DB
 
-preconditions: Log in successfully 
+preconditions: Log in successful 
 
 Basic flow:
 	1)Click on menu
@@ -108,7 +108,7 @@ players:
   app user
   
 preconditions:
- log in
+ Log in successful
  
 Basic flow:
 	1) Select menu
