@@ -58,6 +58,53 @@ post-conditions: The forum is given a name and description
 
 
 
+### Purchase In Store
+
+description: The user will be able to make a purchase in the on-line store
+
+players: User, Admin, Data base, Out-Source payment
+
+preconditions: user logged in succesfully
+
+Basic flow:
+
+	1) Click On Menu
+	2) Click on Store
+	3) Choose wanted item for purchase
+	4) Click on add to cart button
+  5) Click on view cart
+  6) Click on make purchase button
+  7) Redirect to out source payment site
+  8) Inserting payment method
+  9)  Notification of payment received
+  10) Redirect back to app
+  11) Pop up message that item has been ordered
+
+alternate flow 1:
+
+  5) Click on return to store
+  6) Choosing additional item
+  7) Click on add to cart
+  8) Click on view cart
+  9) Click on make purchase button
+  10) Redirect to out source payment site
+  11) Inserting payment method
+  12)  Notification of payment received
+  13) Redirect back to app
+  14) Pop up message that item has been ordered
+  
+exception flow:
+
+  1) if item is not in stock there will be an indication message
+  2) if purchase was cancelled or declined, there will be an indication message
+
+
+post conditions:
+
+user will have an order of an item from the store
+
+
+
 
 ### Membership or donation payment
 
@@ -91,6 +138,85 @@ alternate flow:
 exception flow:
 
 post-conditions: user has paid or donated the organization
+
+
+
+### Contact Support
+
+description: the user will be able to send inquiry to the admin.
+
+players: user
+
+preconditions: the user have to be already registered and login.
+
+Basic flow:
+
+	1) login
+	2) scroll down the screen
+	3) press "contact us"
+	4) fill your name and your email in the place desined for it.
+  5) fill your messegein the place desined for it.
+  6) press send.
+
+alternate flow:
+------
+exception flow:
+------
+
+post conditions:
+the messege will be sent to the admin.
+
+
+
+### View Info 
+
+description:The user can view details and information about the 'EGOZ' unit and the 'SAYERET HATZPHONIT' organization
+
+players: User, Admin, data base
+
+preconditions:Logged in 
+
+Basic flow:
+
+	1) click on menu
+	2) menu shows up
+	3) click on 'info'
+	4) info shows up
+
+alternate flow:--------
+
+exception flow:--------
+
+
+post conditions:The user see the information
+
+
+
+### sign up or login.
+
+description:
+The user will have the ability to enter the app by signning up with user name and password.
+
+players: user.
+
+preconditions:
+-to login: if the user already signed up.
+-the user Will have to meet the registration conditions to signup.
+
+Basic flow:
+	1) open the app.
+	2) insert username+password.
+	3) press login.
+	4)
+
+alternate flow:
+If the user was not registered, in the login page will be signup option.
+
+exception flow:
+if the user insert a wrong password/username, the app will inform the user and won't let him enter.
+
+post conditions:
+the user will get into the app.
 
 
 
@@ -131,6 +257,35 @@ alternate 2:
 exception flow:
 	1)if the user already exists when trying to add a user alert the admin that the user is already in use
 	2)if the user does not exist when deleting a user alert the admin that the user does not exist
+
+
+
+### change donation link
+
+description: the admin would be able to change to link to the payment site
+
+players: admin
+
+preconditions: logged in as admin
+
+Basic flow:
+  1) click on menu
+  2) menu shows up 
+  3) click on admin setting
+  4) admin settings show up
+  5) enter link into change link input
+  6) click save
+  7) confirm window shows up
+  8) click confirm 
+
+alternate flow:
+  8) click on cancle 
+  9) original link is shown in the link input
+
+exception flow:
+  if the link that was put is invalid the link input turns red and a message appears
+
+post conditions: the link to the payment site was changed
 
 
 post-conditions: changed a users status
