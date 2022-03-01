@@ -158,10 +158,8 @@ Basic flow:
   5) fill your messegein the place desined for it.
   6) press send.
 
-alternate flow:
-------
-exception flow:
-------
+alternate flow:------
+exception flow:------
 
 post conditions:
 the messege will be sent to the admin.
