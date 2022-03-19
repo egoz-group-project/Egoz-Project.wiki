@@ -1,0 +1,6 @@
+| Risk	                                          | likelihood of occurrence|Steps to reduce risk|Response|Severity |
+|-------------------------------------------------|-------------------------|--------------------------------------------------------------|--------|---------|
+|The customer will be unhappy with the end product|Low|Keep in touch with the customer and get feedback at every step|We will change the parts that the customer did not like so that he will be satisfied with the end result|High|
+|Working with new tools in an unfamiliar environment can cause development to take longer as time is needed to learn everything.|High|We will spend a lot of time learning about the tools we will use prior to the developing phase in order to come prepared for the job.|We will study and prepare as much as we can as well as get help and advice from others who are familiar with the tools we will be using.|Low|
+|Not enough storage space on the server|High|We will calculate the approx. size and try to estimate it before we begin.|We will look into the possibility of buying additional storage space |High|
+|Delay in schedule|High|We will schedule meetings at least once a week, so the total pace can be measured. After the meeting, another meeting will be scheduled|We will schedule additional weekly meetings if there is a backlog.|High|
