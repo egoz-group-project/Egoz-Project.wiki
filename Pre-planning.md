@@ -1,5 +1,5 @@
 # Use Case UML
-![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/UML1.jpg)
+![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/UML2.png)
 
 # Use Case Templates
 ### Upload Job
