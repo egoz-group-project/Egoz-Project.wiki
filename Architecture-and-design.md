@@ -19,7 +19,7 @@
 \* Admin only
 
 ## High level architecture
-![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/high%20level%20architecture.jpg)
+![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/high%20level%20architecture2.jpg)
 
 ## Database Layout
 ![](https://github.com/egoz-group-project/EgozProject/blob/main/wiki_images/database%20layout.jpg)
